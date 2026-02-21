@@ -8,3 +8,5 @@ run/
 *.iws
 *.class
 .DS_Store
+gradle-[0-9]*-bin.zip
+gradle-[0-9]*\
