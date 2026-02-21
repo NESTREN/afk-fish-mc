@@ -1,0 +1,14 @@
+{
+  "category.afk-fish.main": "AFK Fish",
+  "key.afk-fish.toggle": "Переключить AFK-рыбалку",
+  "msg.afk-fish.started": "AFK-рыбалка включена",
+  "msg.afk-fish.stopped": "AFK-рыбалка выключена",
+  "msg.afk-fish.auto_started": "AFK-рыбалка включена автоматически (удочка + вода рядом)",
+  "msg.afk-fish.no_rod": "AFK-рыбалка остановлена: в основной руке нет удочки",
+  "title.afk-fish.config": "Настройки AFK Fish",
+  "category.afk-fish.general": "Общие",
+  "option.afk-fish.auto_start": "Автостарт рядом с водой",
+  "option.afk-fish.scan_radius": "Радиус поиска воды",
+  "option.afk-fish.recast_delay": "Задержка перед перезабросом (тики)",
+  "option.afk-fish.actionbar": "Показывать статус в action bar"
+}
