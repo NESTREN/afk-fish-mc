@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "afk-fish",
+  "version": "${version}",
+  "name": "AFK Fish",
+  "description": "Fabric mod for automatic fishing with hotkey and smart auto-start.",
+  "authors": [
+    "afk-fish-mc"
+  ],
+  "contact": {
+    "sources": "https://github.com/example/afk-fish-mc"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "dev.afkfish.AfkFishMod"
+    ],
+    "client": [
+      "dev.afkfish.AfkFishClient"
+    ],
+    "modmenu": [
+      "dev.afkfish.AfkFishModMenuIntegration"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": ">=1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

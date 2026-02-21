@@ -1,0 +1,14 @@
+{
+  "category.afk-fish.main": "AFK Fish",
+  "key.afk-fish.toggle": "Toggle AFK Fishing",
+  "msg.afk-fish.started": "AFK Fishing enabled",
+  "msg.afk-fish.stopped": "AFK Fishing disabled",
+  "msg.afk-fish.auto_started": "AFK Fishing enabled automatically (rod + water detected)",
+  "msg.afk-fish.no_rod": "AFK Fishing stopped: no fishing rod in main hand",
+  "title.afk-fish.config": "AFK Fish Settings",
+  "category.afk-fish.general": "General",
+  "option.afk-fish.auto_start": "Auto-start near water",
+  "option.afk-fish.scan_radius": "Water scan radius",
+  "option.afk-fish.recast_delay": "Recast delay (ticks)",
+  "option.afk-fish.actionbar": "Show status in action bar"
+}
